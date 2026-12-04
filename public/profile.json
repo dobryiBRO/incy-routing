@@ -890,6 +890,7 @@
     "domain:parlamentri.ru",
     "domain:patriarchia.ru",
     "domain:paywb.com",
+    "domain:payzonaecom.com",
     "domain:peiluyou.com",
     "domain:penza.ru",
     "domain:perekrestok.com",
@@ -2936,6 +2937,7 @@
     "domain:verilystudyhub.com",
     "domain:verilystudywatch.com",
     "domain:verilystudywatch.org",
+    "domain:vibes.ai",
     "domain:viewpointsfromfacebook.com",
     "domain:wa.me",
     "domain:wallet.com",
@@ -3427,5 +3429,5 @@
   "DomainStrategy": "IPIfNonMatch",
   "FakeDNS": "false",
   "useChunkFiles": false,
-  "LastUpdated": "1795650081"
+  "LastUpdated": "1796392093"
 }
