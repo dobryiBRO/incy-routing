@@ -2829,6 +2829,7 @@
     "domain:openai.com",
     "domain:openai.com.cdn.cloudflare.net",
     "domain:openai.org",
+    "domain:openaimerge.com",
     "domain:opencreate.org",
     "domain:opengraphprotocol.com",
     "domain:opengraphprotocol.org",
@@ -2885,6 +2886,7 @@
     "domain:schemer.com",
     "domain:screenwisetrends.com",
     "domain:screenwisetrendspanel.com",
+    "domain:searchgpt.com",
     "domain:sheets.new",
     "domain:shopfacebook.com",
     "domain:slides.new",
@@ -3287,6 +3289,8 @@
     "full:notebooklm-pa.googleapis.com",
     "full:notebooklm.googleapis.com",
     "full:o.pki.goog",
+    "full:o207216.ingest.sentry.io",
+    "full:o207216.ingest.us.sentry.io",
     "full:o33249.ingest.sentry.io",
     "full:o33249.ingest.us.sentry.io",
     "full:ocsp.pki.goog",
@@ -3429,5 +3433,5 @@
   "DomainStrategy": "IPIfNonMatch",
   "FakeDNS": "false",
   "useChunkFiles": false,
-  "LastUpdated": "1796392093"
+  "LastUpdated": "1796423849"
 }
