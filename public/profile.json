@@ -2841,6 +2841,7 @@
     "domain:openai.com",
     "domain:openai.com.cdn.cloudflare.net",
     "domain:openai.org",
+    "domain:openaifoundation.org",
     "domain:openaimerge.com",
     "domain:opencreate.org",
     "domain:opengraphprotocol.com",
@@ -3452,5 +3453,5 @@
   "DomainStrategy": "IPIfNonMatch",
   "FakeDNS": "false",
   "useChunkFiles": false,
-  "LastUpdated": "1797431841"
+  "LastUpdated": "1797502068"
 }
