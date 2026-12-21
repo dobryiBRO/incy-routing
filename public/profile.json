@@ -1303,6 +1303,7 @@
     "domain:volganet.net",
     "domain:volgoduma.ru",
     "domain:volgograd.ru",
+    "domain:volna.top",
     "domain:vologda-oblast.ru",
     "domain:vologda.ru",
     "domain:vologdazso.ru",
@@ -3453,5 +3454,5 @@
   "DomainStrategy": "IPIfNonMatch",
   "FakeDNS": "false",
   "useChunkFiles": false,
-  "LastUpdated": "1797502068"
+  "LastUpdated": "1797892825"
 }
