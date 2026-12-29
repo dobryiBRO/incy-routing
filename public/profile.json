@@ -727,6 +727,7 @@
     "domain:mcc250.pub.3gppnetwork.org",
     "domain:mcs.st",
     "domain:mcx.ru",
+    "domain:mediascope.net",
     "domain:medrocket.me",
     "domain:medsi.com",
     "domain:medsi.pro",
@@ -1182,6 +1183,7 @@
     "domain:tinkoffmobile.com",
     "domain:tips.tips",
     "domain:tiwi.pro",
+    "domain:tns-counter.ru",
     "domain:tochka-tech.com",
     "domain:tochka.com",
     "domain:tok.media",
@@ -1401,6 +1403,7 @@
     "domain:xn--p1ai",
     "domain:ya.cc",
     "domain:yadi.sk",
+    "domain:yadro.com",
     "domain:yadro.ru",
     "domain:yads.tech",
     "domain:yakutia.ru",
@@ -2406,6 +2409,7 @@
     "domain:google-syndication.com",
     "domain:google.ad",
     "domain:google.ae",
+    "domain:google.ai",
     "domain:google.al",
     "domain:google.am",
     "domain:google.as",
@@ -3481,5 +3485,5 @@
   "DomainStrategy": "IPIfNonMatch",
   "FakeDNS": "false",
   "useChunkFiles": false,
-  "LastUpdated": "1798503246"
+  "LastUpdated": "1798581125"
 }
